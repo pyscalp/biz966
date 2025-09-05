@@ -1,0 +1,5 @@
+// public/images/gallery-1.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none" stroke="#D6BCFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="100" cy="100" r="80" fill="#F7FAFC"/>
+  <path d="M70 90a30 30 0 0 1 60 0c0 20-30 40-30 40s-30-20-30-40Z" fill="#6B46C1"/>
+</svg>

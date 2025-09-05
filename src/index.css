@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-text bg-background;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-text;
+  }
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply block py-2 px-3 text-text-light hover:text-primary transition-colors duration-200;
+  }
+  .nav-link.active {
+    @apply text-primary font-medium border-b-2 border-primary;
+  }
+  @screen lg {
+    .nav-link.active {
+      @apply border-b-2;
+    }
+  }
+}
